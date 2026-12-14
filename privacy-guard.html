@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KN Privacy Guard – Privacy Policy | K.N. SOLUTIONS</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1c1c1e;background:#fafafa;line-height:1.65;max-width:760px;margin:0 auto;padding:48px 24px}
+h1{margin-bottom:6px}h2{margin:28px 0 8px;font-size:1.15rem}p,li{margin-bottom:8px}ul{padding-left:20px}a{color:#2457d6}
+</style>
+</head>
+<body>
+<p><a href="index.html">&larr; K.N. SOLUTIONS</a></p>
+<h1>KN Privacy Guard – Privacy Policy</h1>
+<p>Last updated: December 14, 2026</p>
+<p>KN Privacy Guard ("the app") is an Android app published on Google Play by K.N. SOLUTIONS ("we", "us"). It shows you which apps on your phone can see your photos, how much data they upload, and which companies receive it. This policy explains what the app accesses and what happens to that information.</p>
+
+<h2>The short version</h2>
+<ul>
+<li>Everything the app learns about your phone stays on your phone.</li>
+<li>We do not collect, upload, sell or share your personal data, photos, contacts, browsing history or the list of apps you use.</li>
+<li>We have no accounts, no analytics and no advertising in the app.</li>
+</ul>
+
+<h2>What the app accesses on your phone, and why</h2>
+<ul>
+<li><strong>List of installed apps</strong> (QUERY_ALL_PACKAGES): to check which apps can read your photos and files, and which tracking libraries they contain. This is the app's core security function.</li>
+<li><strong>Usage access</strong> (PACKAGE_USAGE_STATS, which you grant in Settings): to read Android's data-usage counters, so the app can show how much each app uploads and whether it did so while you were not using it.</li>
+<li><strong>VPN service (Photo trail, optional)</strong>: when you turn on Photo trail, the app runs a local VPN on your phone that only looks at DNS lookups (the website names apps ask for, such as <em>upload.example.com</em>). It records which app asked for which name, so you can see which companies receive an app's uploads. The contents of your traffic, including your photos, never pass through the app, and the lookup log is stored only on your phone. Lookups are forwarded to a public DNS resolver (Cloudflare 1.1.1.1, falling back to Google 8.8.8.8), encrypted with DNS-over-HTTPS by default, so the resolver receives the website name your phone looks up, as with any DNS service. The app also blocks lookups of known scam, phishing and malware sites using a public list (HaGeZi Threat Intelligence Feeds) that it downloads and updates on your phone. Photo trail is not a full VPN: it does not hide your IP address or route your traffic through our servers. You can turn it off at any time.</li>
+<li><strong>Photo lock (optional)</strong>: for apps you choose, the app removes photo and file permissions shortly after you leave them, using the Shizuku helper app that you install and approve yourself.</li>
+<li><strong>Notifications</strong>: to alert you when an app uploads a lot of data in the background or tries to open a scam site.</li>
+<li><strong>Internet</strong>: used only to forward your phone's DNS lookups while Photo trail is on, to update the scam-site list, and to talk to Google Play for the subscription.</li>
+</ul>
+
+<h2>Subscription and payments</h2>
+<p>KN Privacy Guard Pro is a subscription sold through Google Play. Google processes the payment; we never see your card details. Google tells the app only whether your subscription is active. You can cancel at any time in Google Play &rsaquo; Payments &amp; subscriptions.</p>
+
+<h2>Data sharing</h2>
+<p>We do not share any data with third parties. Google Play processes subscription payments under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>, and the DNS resolver you use receives website lookups as described above.</p>
+
+<h2>Data retention and deletion</h2>
+<p>All logs (upload history, Photo trail lookups, alerts) are stored only on your phone. Uninstalling the app, or clearing its storage in Android Settings, deletes them permanently. Because we hold no data about you, there is nothing for us to delete on our side, but you can email us with any questions.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 13, and we do not knowingly collect information from them.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we will update this page and the date above.</p>
+
+<h2>Contact</h2>
+<p>K.N. SOLUTIONS, 2-238/4/A/1, Road No. 6, Amaravathi Colony, Mavala, Adilabad, Telangana 504001, India<br>Email: <a href="mailto:akilesh6710@gmail.com">akilesh6710@gmail.com</a></p>
+</body>
+</html>
